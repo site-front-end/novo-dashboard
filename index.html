@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Futurista Neon</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Dashboard Comercial Futurista ⚡</h1>
+    <nav class="menu">
+        <button onclick="filtrarProdutos('todos')">Todos</button>
+        <button onclick="filtrarProdutos('acessorios')">Acessórios</button>
+        <button onclick="filtrarProdutos('wearables')">Wearables</button>
+        <button onclick="filtrarProdutos('imersao')">Imersão</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="produto" data-cat="acessorios" onclick="mostrarDetalhes('pulseira')">
+        <h2>Pulseira Holográfica</h2>
+        <p class="desc">Projetor pessoal de hologramas.</p>
+        <button class="btn-comprar">Detalhes</button>
+    </div>
+
+    <div class="produto" data-cat="wearables" onclick="mostrarDetalhes('oculos')">
+        <h2>Óculos de Realidade Mista</h2>
+        <p class="desc">Percepção expandida com IA contínua.</p>
+        <button class="btn-comprar">Detalhes</button>
+    </div>
+
+    <div class="produto" data-cat="imersao" onclick="mostrarDetalhes('luvas')">
+        <h2>Luvas Hápticas</h2>
+        <p class="desc">Sinta o digital com tato real.</p>
+        <button class="btn-comprar">Detalhes</button>
+    </div>
+
+    <div class="produto" data-cat="imersao" onclick="mostrarDetalhes('pod')">
+        <h2>Pod Neural</h2>
+        <p class="desc">Experiências imersivas profundas.</p>
+        <button class="btn-comprar">Detalhes</button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Desenvolvido por <strong>Jhonatas Augusto</strong> — Front End 💜</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="fechar" onclick="fecharModal()">×</span>
+        <h2 id="modalTitulo"></h2>
+        <p id="modalTexto"></p>
+        <span id="modalExtra"></span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

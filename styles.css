@@ -1,0 +1,117 @@
+/* Estilo Futurista Neon Roxo 💜 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: radial-gradient(circle, #1a0029, #000);
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: #2a003f;
+    box-shadow: 0 0 15px #b300ff;
+}
+
+.menu button {
+    margin: 5px;
+    padding: 10px 18px;
+    border: 2px solid #b300ff;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.menu button:hover {
+    background: #b300ff;
+    box-shadow: 0 0 12px #ff48ff;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    padding: 25px;
+}
+
+.produto {
+    background: #240036;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #9400d3;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.produto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 26px #d000ff;
+}
+
+.btn-comprar {
+    margin-top: 12px;
+    background: #b300ff;
+    border: none;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-comprar:hover {
+    background: #ff48ff;
+    transform: scale(1.05);
+}
+
+footer {
+    padding: 16px;
+    background: #1d0030;
+    font-size: 0.9rem;
+    opacity: .9;
+}
+
+/* MODAL Animation */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(6px);
+    background: rgba(0,0,0,0.75);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 450px;
+    background: #1a002f;
+    border: 2px solid #c300ff;
+    border-radius: 12px;
+    padding: 25px;
+    animation: neonGlow .45s ease forwards;
+    box-shadow: 0 0 25px #cc00ff;
+}
+
+.fechar {
+    float: right;
+    cursor: pointer;
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff9fff;
+    transition: .2s;
+}
+
+.fechar:hover {
+    color: #ffffff;
+}
+
+@keyframes neonGlow {
+    0% { transform: scale(.7); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
